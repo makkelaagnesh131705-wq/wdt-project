@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+/* NAVBAR */
+
+.header{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:20px 100px;
+background:black;
+color:white;
+}
+
+.logo{
+font-size:35px;
+font-weight:bold;
+}
+
+.logo span{
+color:#ff3ea5;
+}
+
+.navbar a{
+margin:0 20px;
+text-decoration:none;
+color:white;
+font-size:20px;
+}
+
+.navbar a:hover{
+color:#ff3ea5;
+}
+
+/* ICONS */
+
+.icons{
+display:flex;
+align-items:center;
+}
+
+.icons a{
+margin-left:20px;
+font-size:22px;
+cursor:pointer;
+color:white;
+text-decoration:none;
+}
+
+.icons a:visited{
+color:white;
+}
+
+.icons a:hover{
+color:#ff3ea5;
+}
+
+.icons i{
+font-size:22px;
+}
+
+/* CART COUNT */
+
+.cart-box{
+text-align:right;
+padding:10px 30px;
+font-size:18px;
+}
+
+/* SERVICE ICONS */
+
+.icons-container{
+display:flex;
+justify-content:space-between;
+padding:25px;
+background:#eee;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.icon-box{
+display:flex;
+align-items:center;
+background:#fff;
+padding:20px;
+flex:1;
+border-radius:8px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+.icon-box img{
+width:60px;
+margin-right:20px;
+}
+
+.icon-box h3{
+font-size:18px;
+}
+
+.icon-box p{
+font-size:14px;
+color:#555;
+}
+
+/* PRODUCTS */
+
+.heading{
+text-align:center;
+font-size:35px;
+margin:30px 0;
+}
+
+.heading span{
+color:#ff4d6d;
+}
+
+.products .box-container{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+padding:20px;
+}
+
+.products .box{
+background:#fff;
+border-radius:10px;
+padding:15px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.products .image{
+width:100%;
+height:250px;
+display:flex;
+align-items:center;
+justify-content:center;
+background:#f8f8f8;
+overflow:hidden;
+border-radius:8px;
+}
+
+.products .image img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.product-icons{
+margin-top:10px;
+}
+
+.product-icons a{
+margin:0 8px;
+color:#333;
+font-size:22px;
+text-decoration:none;
+}
+
+.product-icons .cart-btn{
+background:#ff4d6d;
+color:white;
+padding:6px 12px;
+border-radius:3px;
+font-size:14px;
+cursor:pointer;
+}
+
+.products h3{
+margin-top:10px;
+}
+
+.price{
+color:#ff4d6d;
+font-weight:bold;
+font-size:20px;
+}
+
+.price span{
+text-decoration:line-through;
+color:#777;
+font-size:14px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+.products .box-container{
+grid-template-columns:repeat(2,1fr);
+}
+}
+
+@media(max-width:600px){
+.products .box-container{
+grid-template-columns:1fr;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="logo">Flower<span>.</span></div>
+
+<nav class="navbar">
+<a href="welcome.html">Home</a>
+<a href="about.html">About</a>
+<a href="product.html">Products</a>
+<a href="reviews.html">Review</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="icons">
+<a href="#"><i class="fa-solid fa-heart"></i></a>
+<a href="cart.html"><i class="fas fa-shopping-cart"></i></a>
+<a href="#"><i class="fa-solid fa-user"></i></a>
+</div>
+
+</header>
+
+
+<!-- CART COUNT -->
+
+<div class="cart-box">
+🛒 Cart Items: <span id="cart-count">0</span>
+</div>
+
+
+<!-- SERVICE ICONS -->
+
+<div class="icons-container">
+
+<div class="icon-box">
+<img src="img-2.png">
+<div>
+<h3>Secure payment</h3>
+<p>secured by paypal</p>
+</div>
+</div>
+
+<div class="icon-box">
+<img src="img-3.png">
+<div>
+<h3>offer & gifts</h3>
+<p>on all orders</p>
+</div>
+</div>
+
+<div class="icon-box">
+<img src="img-1.png">
+<div>
+<h3>free delivery</h3>
+<p>on all orders</p>
+</div>
+</div>
+
+<div class="icon-box">
+<img src="img-4.png">
+<div>
+<h3>10 days return</h3>
+<p>moneyback guarantee</p>
+</div>
+</div>
+
+</div>
+
+
+<section class="products">
+
+<h1 class="heading">Latest <span>Products</span></h1>
+
+<div class="box-container">
+
+<!-- PRODUCT 1 -->
+
+<div class="box">
+<div class="image">
+<img src="flower.jpg">
+</div>
+
+<h3>Flower Pot</h3>
+
+<div class="price">$12.99 <span>$15.88</span></div>
+
+<div class="product-icons">
+<a href="#" class="fas fa-heart"></a>
+
+<a href="#" class="cart-btn"
+onclick="addToCart('Flower Pot',12.99,'flower.jpg')">
+Add to Cart
+</a>
+
+<a href="#" class="fas fa-share"></a>
+</div>
+</div>
+
+<!-- PRODUCT 2 -->
+
+<div class="box">
+<div class="image">
+<img src="flower 6.jpg">
+</div>
+
+<h3>Flower Pot</h3>
+
+<div class="price">$12.99 <span>$15.88</span></div>
+
+<div class="product-icons">
+<a href="#" class="fas fa-heart"></a>
+
+<a href="#" class="cart-btn"
+onclick="addToCart('Flower Pot',12.99,'flower.jpg')">
+Add to Cart
+</a>
+
+<a href="#" class="fas fa-share"></a>
+</div>
+</div>
+
+<!-- PRODUCT 3 -->
+
+<div class="box">
+<div class="image">
+<img src="flo.jpg">
+</div>
+
+<h3>Flower Pot</h3>
+
+<div class="price">$12.99 <span>$15.88</span></div>
+
+<div class="product-icons">
+<a href="#" class="fas fa-heart"></a>
+
+<a href="#" class="cart-btn"
+onclick="addToCart('Flower Pot',12.99,'flower.jpg')">
+Add to Cart
+</a>
+
+<a href="#" class="fas fa-share"></a>
+</div>
+</div>
+
+<!-- PRODUCT 4 -->
+
+<div class="box">
+<div class="image">
+<img src="f9.jpg">
+</div>
+
+<h3>Flower Pot</h3>
+
+<div class="price">$12.99 <span>$15.88</span></div>
+
+<div class="product-icons">
+<a href="#" class="fas fa-heart"></a>
+
+<a href="#" class="cart-btn"
+onclick="addToCart('Flower Pot',12.99,'flower.jpg')">
+Add to Cart
+</a>
+
+<a href="#" class="fas fa-share"></a>
+</div>
+</div>
+
+<!-- PRODUCT 5 -->
+
+<div class="box">
+<div class="image">
+<img src="f7.webp">
+</div>
+
+<h3>Flower Pot</h3>
+
+<div class="price">$12.99 <span>$15.88</span></div>
+
+<div class="product-icons">
+<a href="#" class="fas fa-heart"></a>
+
+<a href="#" class="cart-btn"
+onclick="addToCart('Flower Pot',12.99,'flower.jpg')">
+Add to Cart
+</a>
+
+<a href="#" class="fas fa-share"></a>
+</div>
+</div>
+
+<!-- PRODUCT 6 -->
+
+<div class="box">
+<div class="image">
+<img src="buw.jpg">
+</div>
+
+<h3>Flower Pot</h3>
+
+<div class="price">$12.99 <span>$15.88</span></div>
+
+<div class="product-icons">
+<a href="#" class="fas fa-heart"></a>
+
+<a href="#" class="cart-btn"
+onclick="addToCart('Flower Pot',12.99,'flower.jpg')">
+Add to Cart
+</a>
+
+<a href="#" class="fas fa-share"></a>
+</div>
+</div>
+
+
+<!-- PRODUCT 7 -->
+
+<div class="box">
+<div class="image">
+<img src="f8.jpg">
+</div>
+
+<h3>Flower Pot</h3>
+
+<div class="price">$10.99 <span>$15.88</span></div>
+
+<div class="product-icons">
+<a href="#" class="fas fa-heart"></a>
+
+<a href="#" class="cart-btn"
+onclick="addToCart('Flower Pot',10.99,'f8.jpg')">
+Add to Cart
+</a>
+
+<a href="#" class="fas fa-share"></a>
+</div>
+</div>
+
+
+<!-- PRODUCT 8 -->
+
+<div class="box">
+<div class="image">
+<img src="fl.jpg">
+</div>
+
+<h3>Flower Pot</h3>
+
+<div class="price">$25.99 <span>$30.88</span></div>
+
+<div class="product-icons">
+<a href="#" class="fas fa-heart"></a>
+
+<a href="#" class="cart-btn"
+onclick="addToCart('Flower Pot',25.99,'fl.jpg')">
+Add to Cart
+</a>
+
+<a href="#" class="fas fa-share"></a>
+</div>
+</div>
+
+
+<!-- PRODUCT 9 -->
+
+<div class="box">
+<div class="image">
+<img src="flow.jpg">
+</div>
+
+<h3>Flower Pot</h3>
+
+<div class="price">$17.99 <span>$20.88</span></div>
+
+<div class="product-icons">
+<a href="#" class="fas fa-heart"></a>
+
+<a href="#" class="cart-btn"
+onclick="addToCart('Flower Pot',17.99,'flow.jpg')">
+Add to Cart
+</a>
+
+<a href="#" class="fas fa-share"></a>
+</div>
+</div>
+
+
+<!-- PRODUCT 10 -->
+
+<div class="box">
+<div class="image">
+<img src="flowe.jpg">
+</div>
+
+<h3>Flower Pot</h3>
+
+<div class="price">$15.99 <span>$19.88</span></div>
+
+<div class="product-icons">
+<a href="#" class="fas fa-heart"></a>
+
+<a href="#" class="cart-btn"
+onclick="addToCart('Flower Pot',15.99,'flowe.jpg')">
+Add to Cart
+</a>
+
+<a href="#" class="fas fa-share"></a>
+</div>
+</div>
+
+
+<!-- PRODUCT 11 -->
+
+<div class="box">
+<div class="image">
+<img src="bou.jpg">
+</div>
+
+<h3>Flower Bouquet</h3>
+
+<div class="price">$25.99 <span>$30.88</span></div>
+
+<div class="product-icons">
+<a href="#" class="fas fa-heart"></a>
+
+<a href="#" class="cart-btn"
+onclick="addToCart('Flower Bouquet',25.99,'bou.jpg')">
+Add to Cart
+</a>
+
+<a href="#" class="fas fa-share"></a>
+</div>
+</div>
+
+<!-- PRODUCT 12 -->
+
+<div class="box">
+<div class="image">
+<img src="bue.jpg">
+</div>
+
+<h3>Flower Bouquet</h3>
+
+<div class="price">$25.99 <span>$30.88</span></div>
+
+<div class="product-icons">
+<a href="#" class="fas fa-heart"></a>
+
+<a href="#" class="cart-btn"
+onclick="addToCart('Flower Bouquet',25.99,'bou.jpg')">
+Add to Cart
+</a>
+
+<a href="#" class="fas fa-share"></a>
+</div>
+</div>
+
+
+</div>
+
+</section>
+
+
+<script>
+
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+// ADD TO CART
+function addToCart(name, price, image){
+
+const product = { name, price, image };
+
+cart.push(product);
+
+localStorage.setItem("cart", JSON.stringify(cart));
+
+updateCartCount();
+
+alert(name + " added to cart 🛒");
+
+}
+
+// UPDATE CART COUNT
+
+function updateCartCount(){
+document.getElementById("cart-count").innerText = cart.length;
+}
+
+// LOAD COUNT ON PAGE LOAD
+
+updateCartCount();
+
+</script>
+
+</body>
+</html>

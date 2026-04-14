@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+/* BACKGROUND VIDEO */
+
+.video-bg{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-1;
+}
+
+/* BODY */
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+color:white;
+}
+
+/* HEADER */
+
+.header{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:20px 100px;
+background:rgba(0,0,0,0.8);
+}
+
+.logo{
+font-size:35px;
+font-weight:bold;
+}
+
+.logo span{
+color:#ff3ea5;
+}
+
+.navbar a{
+margin:0 20px;
+text-decoration:none;
+color:white;
+font-size:20px;
+}
+
+.navbar a:hover{
+color:#ff3ea5;
+}
+
+.icons i{
+margin-left:20px;
+font-size:22px;
+cursor:pointer;
+}
+
+/* ABOUT SECTION */
+
+.about-section{
+padding:80px 10%;
+}
+
+.about-container{
+max-width:1200px;
+margin:auto;
+}
+
+.about-row{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:40px;
+margin-bottom:80px;
+background:rgba(0,0,0,0.55);
+padding:40px;
+border-radius:12px;
+}
+
+.about-row.reverse{
+flex-direction:row-reverse;
+}
+
+.about-text{
+flex:1;
+}
+
+.about-text h1{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.about-text h2{
+font-size:30px;
+margin-bottom:20px;
+}
+
+.about-text p{
+font-size:18px;
+line-height:1.7;
+}
+
+.about-image{
+flex:1;
+}
+
+.about-image img{
+width:100%;
+height:auto;
+border-radius:10px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.about-row{
+flex-direction:column;
+text-align:center;
+}
+
+.about-row.reverse{
+flex-direction:column;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<!-- BACKGROUND VIDEO -->
+
+<video autoplay muted loop class="video-bg">
+<source src="about.mp4" type="video/mp4">
+</video>
+
+
+<!-- HEADER -->
+
+<header class="header">
+
+<div class="logo">Flower<span>.</span></div>
+
+<nav class="navbar">
+<a href="project.html">Home</a>
+<a href="about.html">About</a>
+<a href="product.html">Products</a>
+<a href="reviews.html">Review</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="icons">
+<i class="fa-solid fa-heart"></i>
+<a href="cart.html"><i class="fas fa-shopping-cart"></i></a>
+<i class="fa-solid fa-user"></i>
+</div>
+
+</header>
+
+
+<!-- ABOUT SECTION -->
+
+<section class="about-section">
+
+<div class="about-container">
+
+
+<!-- SECTION 1 -->
+
+<div class="about-row">
+
+<div class="about-text">
+
+<h1>About Us</h1>
+
+<p>
+At our flower shop, we believe flowers are the perfect way to express love,
+happiness, and appreciation. We carefully select fresh flowers to create
+beautiful bouquets for every special moment.
+</p>
+
+<p>
+Our goal is to make flower gifting simple and meaningful for everyone.
+With fresh blooms, elegant arrangements, and reliable delivery,
+we ensure every order spreads happiness.
+</p>
+
+</div>
+
+<div class="about-image">
+<img src="work.jpg">
+</div>
+
+</div>
+
+
+
+<!-- SECTION 2 -->
+
+<div class="about-row reverse">
+
+<div class="about-image">
+<img src="work2.jpg">
+</div>
+
+<div class="about-text">
+
+<h2>Our Mission</h2>
+
+<p>
+Our mission is to provide high-quality flowers and beautiful arrangements
+that make every occasion memorable.
+</p>
+
+<p>
+Whether it's a birthday, wedding, anniversary, or celebration,
+our flowers help people express emotions in the most beautiful way.
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- SECTION 3 -->
+
+<div class="about-row">
+
+<div class="about-text">
+
+<h2>Our Story</h2>
+
+<p>
+Our flower journey started with a simple idea – spreading happiness
+through flowers. Over time we have grown into a trusted flower shop
+known for quality, creativity, and customer satisfaction.
+</p>
+
+<p>
+Today we continue to deliver fresh flowers, elegant bouquets,
+and wonderful floral experiences to our customers.
+</p>
+
+</div>
+
+<div class="about-image">
+<img src="work4.jpg">
+</div>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+</body>
+</html>

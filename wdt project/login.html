@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flower World Login</title>
+
+<style>
+
+body{
+margin:0;
+font-family: Arial, Helvetica, sans-serif;
+overflow:hidden;
+}
+
+/* Background Video */
+#bgVideo{
+position: fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit: cover;
+object-position:center;
+z-index:-1;
+}
+
+/* Main container */
+.main-container{
+display:flex;
+justify-content:flex-end;
+align-items:center;
+height:100vh;
+padding-right:100px;
+}
+
+/* Glass login box */
+.login-box{
+background: rgba(255,255,255,0.2);
+backdrop-filter: blur(10px);
+padding:35px;
+border-radius:15px;
+width:360px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+color:#000;
+}
+
+/* Heading */
+.login-box h1{
+margin-bottom:20px;
+}
+
+/* Inputs */
+.login-box input{
+width:100%;
+padding:10px;
+margin:10px 0;
+border-radius:6px;
+border:1px solid #ccc;
+outline:none;
+}
+
+/* Input focus effect */
+.login-box input:focus{
+border-color:#ff4d6d;
+box-shadow:0 0 5px rgba(255,77,109,0.6);
+}
+
+/* Button */
+.login-box button{
+padding:10px 25px;
+margin-top:15px;
+border:none;
+border-radius:6px;
+background:#ff4d6d;
+color:white;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+/* Button hover */
+.login-box button:hover{
+background:#ff1f4b;
+transform:scale(1.05);
+}
+
+.login-box button:disabled{
+background:#ccc;
+cursor:not-allowed;
+transform:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Background Video -->
+<video autoplay muted loop id="bgVideo">
+<source src="329858_medium.mp4" type="video/mp4">
+</video>
+
+<div class="main-container">
+<div class="login-box">
+
+<h1 style="color: white;">Login to <br> FLOWER WORLD</h1>
+
+<p>
+Mobile Num:
+<input type="text" id="mobile" placeholder="enter your mobile num"
+oninput="onlyNumbers()" onkeyup="checkInput()">
+</p>
+
+<p>
+Password:
+<input type="password" id="password" placeholder="enter your password"
+onkeyup="checkInput()">
+</p>
+
+<button id="loginBtn" onclick="login()" disabled>LOGIN</button>
+
+</div>
+</div>
+
+<script>
+
+function onlyNumbers(){
+let mobileInput=document.getElementById("mobile");
+mobileInput.value=mobileInput.value.replace(/[^0-9]/g,'');
+}
+
+function checkInput(){
+let mobile=document.getElementById("mobile").value;
+let password=document.getElementById("password").value;
+
+document.getElementById("loginBtn").disabled=!(mobile && password);
+}
+
+function login(){
+
+let mobile=document.getElementById("mobile").value;
+let password=document.getElementById("password").value;
+
+if(mobile===""){
+alert("Please enter mobile number");
+return;
+}
+
+if(password===""){
+alert("Please enter password");
+return;
+}
+
+window.location.href="welcome.html";
+}
+
+</script>
+
+</body>
+</html>
